@@ -1,1 +1,1 @@
-https://photography-ashy-psi.vercel.app/photography-portfolio/index.html
+https://effortless-wisp-ce664f.netlify.app
